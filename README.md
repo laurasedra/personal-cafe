@@ -41,8 +41,10 @@ Create a `.env.local` file:
 ```
 NEXT_PUBLIC_SUPABASE_URL=your_supabase_project_url
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
-NEXT_PUBLIC_GOOGLE_PLACES_API_KEY=your_google_places_api_key
+GOOGLE_PLACES_API_KEY=your_google_places_api_key
 ```
+
+`GOOGLE_PLACES_API_KEY` is only read on the server. Don't add a `NEXT_PUBLIC_` prefix to it, because Next.js can expose those variables in the browser.
 
 ### 3. Set up Supabase
 

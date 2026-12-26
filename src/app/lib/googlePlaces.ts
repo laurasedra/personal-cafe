@@ -11,7 +11,7 @@ const PLACE_DETAILS_FIELD_MASK = [
 ].join(',')
 
 export async function fetchPlaceDetails(placeId: string) {
-  const apiKey = process.env.NEXT_PUBLIC_GOOGLE_PLACES_API_KEY
+  const apiKey = process.env.GOOGLE_PLACES_API_KEY
 
   if (!apiKey) {
     throw new Error('Missing Google Places API key on the server')
