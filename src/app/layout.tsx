@@ -18,6 +18,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "Crema: Your Cafe Guide",
   description: "by Laura Sedra",
+  itunes: {
+    appId: '6785064242',
+  },
   icons: {
     icon: [
       { url: "/favicon.png", type: "image/png" },
