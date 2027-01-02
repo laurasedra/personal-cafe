@@ -1,4 +1,4 @@
-# personal cafe
+# Crema (formerly Personal Cafe)
 
 Find cafes and coffee shops near you, personalized to what you're craving.
 

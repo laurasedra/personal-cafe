@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { UmamiAnalytics } from '@/app/components/UmamiAnalytics';
+import { RenameBanner } from '@/app/components/RenameBanner';
 
 
 const geistSans = Geist({
@@ -15,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Personal Cafe",
+  title: "Crema: Your Cafe Guide",
   description: "by Laura Sedra",
   icons: {
     icon: [
@@ -42,6 +43,7 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
+        <RenameBanner />
         {children}
         <UmamiAnalytics />
       </body>
