@@ -189,8 +189,8 @@ export default function Home() {
     try {
       if (navigator.share) {
         await navigator.share({
-          title: `${placeName} on Personal Cafe`,
-          text: `Check out ${placeName} on Personal Cafe.`,
+          title: `${placeName} on Crema`,
+          text: `Check out ${placeName} on Crema.`,
           url: shareUrl
         })
       } else {
@@ -357,7 +357,7 @@ export default function Home() {
               </g>
             </svg>
           </span>
-          <span style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#fdf6f0', letterSpacing: '0.02em' }}>Personal Cafe</span>
+          <span style={{ fontSize: '1.2rem', fontWeight: 'bold', color: '#fdf6f0', letterSpacing: '0.02em' }}>Crema</span>
         </div>
         <div>
           {userEmail ? (

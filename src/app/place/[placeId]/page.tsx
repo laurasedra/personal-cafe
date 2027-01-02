@@ -16,7 +16,7 @@ export async function generateMetadata({
   const place = await fetchPlaceDetails(placeId)
   const placeName = place.displayName?.text || 'A great spot'
   return {
-    title: `${placeName} – Personal Cafe`,
+    title: `${placeName} – Crema`,
   }
 }
 
@@ -59,7 +59,7 @@ export default async function SharedPlacePage({
             </p>
           )}
           <p style={{ margin: '0.5rem 0 0', color: '#a07850', fontSize: '0.85rem', fontStyle: 'italic' }}>
-            Shared via Personal Cafe — find great spots near you
+            Shared via Crema — find great spots near you
           </p>
         </div>
       </section>

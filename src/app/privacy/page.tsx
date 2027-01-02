@@ -19,8 +19,8 @@ const paragraphStyle = {
 }
 
 export const metadata = {
-  title: 'Privacy Policy | Personal Cafe',
-  description: 'Privacy policy for Personal Cafe.',
+  title: 'Privacy Policy | Crema',
+  description: 'Privacy policy for Crema.',
 }
 
 export default function PrivacyPolicy() {
@@ -45,13 +45,13 @@ export default function PrivacyPolicy() {
             Privacy Policy
           </h1>
           <p style={{ margin: '0 0 2rem', fontSize: '0.9rem', color: '#8a6a50', fontStyle: 'italic' }}>
-            Last updated June 13, 2026
+            Last updated January 1, 2027
           </p>
 
           <section style={sectionStyle}>
             <p style={paragraphStyle}>
-              Personal Cafe is operated by Laura Sedra. This policy explains what information
-              the app uses, why it is used, and what happens when you leave Personal Cafe for
+              Crema (formerly Personal Cafe) is operated by Laura Sedra. This policy explains what information
+              the app uses, why it is used, and what happens when you leave Crema for
               a third-party service.
             </p>
           </section>
@@ -59,13 +59,13 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>Information we collect</h2>
             <p style={paragraphStyle}>
-              If you create an account, Personal Cafe uses your email address for sign in.
+              If you create an account, Crema uses your email address for sign in.
               If you save preferences, the app stores your travel mode, price range, and
               dietary preferences. If you save places, the app stores the place name, address,
               and place identifier.
             </p>
             <p style={paragraphStyle}>
-              When you search, your browser may ask for your location. Personal Cafe uses that
+              When you search, your browser may ask for your location. Crema uses that
               location to find nearby cafes and coffee shops. The app does not ask for location
               access until you search or use Pick for me.
             </p>
@@ -74,7 +74,7 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>How we use information</h2>
             <p style={paragraphStyle}>
-              Personal Cafe uses your information to show nearby results, apply your saved
+              Crema uses your information to show nearby results, apply your saved
               preferences, save places to your account, complete login, and understand basic
               app activity such as searches, saved preferences, and Pick for me actions.
             </p>
@@ -83,7 +83,7 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>Service providers</h2>
             <p style={paragraphStyle}>
-              Personal Cafe uses Supabase for account login, profiles, saved places, and app
+              Crema uses Supabase for account login, profiles, saved places, and app
               event records. It uses Google Places API to search for nearby cafes and coffee
               shops. Hosting providers may process technical data needed to serve the site.
             </p>
@@ -92,9 +92,9 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>Affiliate and ordering links</h2>
             <p style={paragraphStyle}>
-              Personal Cafe may include affiliate links, ordering links, or links to third-party
+              Crema may include affiliate links, ordering links, or links to third-party
               services. If you click one of those links, the third party may collect information
-              under its own privacy policy. Personal Cafe is not responsible for privacy practices
+              under its own privacy policy. Crema is not responsible for privacy practices
               on other sites.
             </p>
           </section>
@@ -102,7 +102,7 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>Cookies and browser storage</h2>
             <p style={paragraphStyle}>
-              Personal Cafe and its service providers may use cookies or browser storage to keep
+              Crema and its service providers may use cookies or browser storage to keep
               you signed in and support app features. The app also uses session storage to remember
               a pending search or saved place when you are sent to login.
             </p>
@@ -111,7 +111,7 @@ export default function PrivacyPolicy() {
           <section style={sectionStyle}>
             <h2 style={headingStyle}>Children</h2>
             <p style={paragraphStyle}>
-              Personal Cafe is not intended for children under 13. The app should not be used by
+              Crema is not intended for children under 13. The app should not be used by
               children under 13.
             </p>
           </section>
